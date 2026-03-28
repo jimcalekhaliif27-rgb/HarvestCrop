@@ -1,0 +1,3 @@
+[submodule "carecrop"]
+	path = carecrop
+	url = https://github.com/imadudinke/carecrop.git
